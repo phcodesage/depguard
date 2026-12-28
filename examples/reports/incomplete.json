@@ -1,0 +1,50 @@
+{
+  "advisory_status": "partial",
+  "dependencies": [
+    {
+      "dev": false,
+      "ecosystem": "npm",
+      "location": "node_modules/example-widget",
+      "lockfile": "package-lock.json",
+      "name": "example-widget",
+      "version": "1.0.0"
+    }
+  ],
+  "findings": [
+    {
+      "dependency": {
+        "dev": false,
+        "ecosystem": "npm",
+        "location": "node_modules/example-widget",
+        "lockfile": "package-lock.json",
+        "name": "example-widget",
+        "version": "1.0.0"
+      },
+      "id": "EXAMPLE-001",
+      "url": "https://osv.dev/vulnerability/EXAMPLE-001"
+    }
+  ],
+  "generated_at": "2026-01-02T03:04:05Z",
+  "inventory_status": "complete",
+  "issues": [
+    {
+      "message": "OSV returned HTTP 503; advisory coverage is incomplete",
+      "path": "OSV"
+    }
+  ],
+  "limitations": [
+    "Runtime declarations are inventory only; deployed PHP/Node versions and runtime advisories are not checked.",
+    "Known advisory matches do not establish absence of malware or undisclosed vulnerabilities.",
+    "Lockfiles describe intended dependencies; installed artifacts and integrity are not verified.",
+    "No updates, compatibility resolution, reachability analysis, or application tests are performed."
+  ],
+  "root": "/example/app",
+  "runtimes": [
+    {
+      "declared": ">=22",
+      "name": "node",
+      "source": "package.json"
+    }
+  ],
+  "schema_version": 1
+}
