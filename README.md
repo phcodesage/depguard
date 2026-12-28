@@ -45,6 +45,9 @@ go run ./cmd/depguard scan examples/mixed-project
 The example deliberately names a vulnerable package; its online scan should
 produce findings and exit 1. These are demonstration files, not an application.
 
+See the [JSON report reference](docs/JSON_REPORT.md) for field definitions,
+sample reports and how to distinguish incomplete coverage from no findings.
+
 ## What works today
 
 - Recursively discover `package-lock.json` versions 2/3 and `composer.lock`.
